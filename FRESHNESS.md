@@ -8,7 +8,7 @@ Cómo mide global-law lo actualizado que está cada país: [global-law FRESHNESS
 
 ### Legislación consolidada del BOE, comunidades autónomas (datos abiertos) · `spain/aragon/acts`
 
-- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2026-12-09 16:20 UTC**.
+- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2026-12-10 00:51 UTC**.
 - Normas en este repositorio: 260; al día con la fuente: 258; modificadas en la fuente después de la versión de aquí: 2; ya no están en la fuente: 0.
 - Compared with the source in this read: 1 of the 260 acts held here; the others were not compared in this read (see the check's note).
 - Sin publicar: 7 (modificada en la fuente después de la versión de aquí: 2, fuera del alcance de este repositorio: 5); sin motivo: 0.
