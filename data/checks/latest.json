@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T06:22:32Z",
+ "generated": "2026-12-18T08:20:40Z",
  "latest": {
   "boe-autonomico|spain/aragon/acts": {
    "attempt": 1,
@@ -28,11 +28,11 @@
     "repo": 260,
     "source_in_scope": 265
    },
-   "check_id": "es-boe-autonomico-20261217T060747Z",
+   "check_id": "es-boe-autonomico-20261218T061049Z",
    "commits": null,
    "corpus": "spain/aragon/acts",
    "error": null,
-   "finished": "2026-12-17T06:07:54Z",
+   "finished": "2026-12-18T06:10:59Z",
    "flags": [
     {
      "detail": "2 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
@@ -44,7 +44,7 @@
     }
    ],
    "gap": 7,
-   "note": "the BOE's list of 12511 consolidated norms (8882 Estatal, 3629 Autonómico) was read once at 05:18 UTC for the 20 Spanish corpora (check es-boe-estatal-20261217T051821Z); this repository's data run to 2026-10-30; 5 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12513 consolidated norms (8884 Estatal, 3629 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261218T051920Z); this repository's data run to 2026-10-30; 5 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -59,9 +59,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-16T19:43:41Z",
+   "snapshot": "2026-12-17T11:58:31Z",
    "source": "boe-autonomico",
-   "started": "2026-12-17T06:07:47Z",
+   "started": "2026-12-18T06:10:49Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
