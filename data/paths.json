@@ -1,11 +1,13 @@
 {
 "layout": "<kind>/<year>/<number>",
 "since": "2026-11-10",
-"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder.",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
 "paths": {
 "decreto-legislativo-1991-001": "decreto-legislativo/1991/001",
+"decreto-legislativo-2000-001": "decreto-legislativo/2000/001",
 "decreto-legislativo-2000-004": "decreto-legislativo/2000/004",
 "decreto-legislativo-2000-005": "decreto-legislativo/2000/005",
+"decreto-legislativo-2001-002": "decreto-legislativo/2001/002",
 "decreto-legislativo-2004-001": "decreto-legislativo/2004/001",
 "decreto-legislativo-2004-002": "decreto-legislativo/2004/002",
 "decreto-legislativo-2005-001": "decreto-legislativo/2005/001",
@@ -14,6 +16,7 @@
 "decreto-legislativo-2011-001": "decreto-legislativo/2011/001",
 "decreto-legislativo-2013-002": "decreto-legislativo/2013/002",
 "decreto-legislativo-2013-003": "decreto-legislativo/2013/003",
+"decreto-legislativo-2013-004": "decreto-legislativo/2013/004",
 "decreto-legislativo-2014-001": "decreto-legislativo/2014/001",
 "decreto-legislativo-2014-002": "decreto-legislativo/2014/002",
 "decreto-legislativo-2015-001": "decreto-legislativo/2015/001",
@@ -29,11 +32,19 @@
 "decreto-ley-2009-002": "decreto-ley/2009/002",
 "decreto-ley-2011-001": "decreto-ley/2011/001",
 "decreto-ley-2015-003": "decreto-ley/2015/003",
+"decreto-ley-2016-001": "decreto-ley/2016/001",
 "decreto-ley-2016-002": "decreto-ley/2016/002",
 "decreto-ley-2019-002": "decreto-ley/2019/002",
 "decreto-ley-2019-003": "decreto-ley/2019/003",
 "decreto-ley-2019-007": "decreto-ley/2019/007",
 "decreto-ley-2019-009": "decreto-ley/2019/009",
+"decreto-ley-2020-001": "decreto-ley/2020/001",
+"decreto-ley-2020-002": "decreto-ley/2020/002",
+"decreto-ley-2020-004": "decreto-ley/2020/004",
+"decreto-ley-2020-005": "decreto-ley/2020/005",
+"decreto-ley-2020-007": "decreto-ley/2020/007",
+"decreto-ley-2020-008": "decreto-ley/2020/008",
+"decreto-ley-2020-009": "decreto-ley/2020/009",
 "decreto-ley-2021-001": "decreto-ley/2021/001",
 "decreto-ley-2021-003": "decreto-ley/2021/003",
 "decreto-ley-2022-002": "decreto-ley/2022/002",
@@ -47,19 +58,24 @@
 "ley-1986-005": "ley/1986/005",
 "ley-1986-006": "ley/1986/006",
 "ley-1986-007": "ley/1986/007",
+"ley-1986-008": "ley/1986/008",
 "ley-1987-002": "ley/1987/002",
 "ley-1987-008": "ley/1987/008",
 "ley-1989-001": "ley/1989/001",
 "ley-1989-003": "ley/1989/003",
+"ley-1989-009": "ley/1989/009",
 "ley-1990-003": "ley/1990/003",
 "ley-1990-009": "ley/1990/009",
 "ley-1991-001": "ley/1991/001",
 "ley-1992-001": "ley/1992/001",
 "ley-1992-010": "ley/1992/010",
+"ley-1992-014": "ley/1992/014",
 "ley-1993-002": "ley/1993/002",
+"ley-1994-006": "ley/1994/006",
 "ley-1994-009": "ley/1994/009",
 "ley-1996-002": "ley/1996/002",
 "ley-1996-004": "ley/1996/004",
+"ley-1997-003": "ley/1997/003",
 "ley-1997-005": "ley/1997/005",
 "ley-1997-006": "ley/1997/006",
 "ley-1997-010": "ley/1997/010",
@@ -102,6 +118,7 @@
 "ley-2002-002": "ley/2002/002",
 "ley-2002-003": "ley/2002/003",
 "ley-2002-004": "ley/2002/004",
+"ley-2002-005": "ley/2002/005",
 "ley-2002-006": "ley/2002/006",
 "ley-2002-007": "ley/2002/007",
 "ley-2002-008": "ley/2002/008",
@@ -112,6 +129,7 @@
 "ley-2002-013": "ley/2002/013",
 "ley-2002-014": "ley/2002/014",
 "ley-2002-015": "ley/2002/015",
+"ley-2002-016": "ley/2002/016",
 "ley-2002-017": "ley/2002/017",
 "ley-2002-018": "ley/2002/018",
 "ley-2002-019": "ley/2002/019",
@@ -122,6 +140,7 @@
 "ley-2002-027": "ley/2002/027",
 "ley-2002-028": "ley/2002/028",
 "ley-2002-029": "ley/2002/029",
+"ley-2002-030": "ley/2002/030",
 "ley-2002-031": "ley/2002/031",
 "ley-2003-001": "ley/2003/001",
 "ley-2003-005": "ley/2003/005",
@@ -134,6 +153,7 @@
 "ley-2003-017": "ley/2003/017",
 "ley-2003-018": "ley/2003/018",
 "ley-2003-024": "ley/2003/024",
+"ley-2004-006": "ley/2004/006",
 "ley-2004-008": "ley/2004/008",
 "ley-2005-003": "ley/2005/003",
 "ley-2005-004": "ley/2005/004",
@@ -146,6 +166,7 @@
 "ley-2006-009": "ley/2006/009",
 "ley-2006-010": "ley/2006/010",
 "ley-2006-014": "ley/2006/014",
+"ley-2006-015": "ley/2006/015",
 "ley-2006-016": "ley/2006/016",
 "ley-2006-017": "ley/2006/017",
 "ley-2007-001": "ley/2007/001",
@@ -157,11 +178,15 @@
 "ley-2008-002": "ley/2008/002",
 "ley-2008-004": "ley/2008/004",
 "ley-2009-001": "ley/2009/001",
+"ley-2009-002": "ley/2009/002",
+"ley-2009-004": "ley/2009/004",
 "ley-2009-005": "ley/2009/005",
 "ley-2009-006": "ley/2009/006",
 "ley-2009-009": "ley/2009/009",
 "ley-2009-011": "ley/2009/011",
 "ley-2010-007": "ley/2010/007",
+"ley-2011-001": "ley/2011/001",
+"ley-2011-003": "ley/2011/003",
 "ley-2011-009": "ley/2011/009",
 "ley-2011-010": "ley/2011/010",
 "ley-2012-004": "ley/2012/004",
@@ -184,6 +209,7 @@
 "ley-2015-001": "ley/2015/001",
 "ley-2015-003": "ley/2015/003",
 "ley-2015-004": "ley/2015/004",
+"ley-2015-005": "ley/2015/005",
 "ley-2015-006": "ley/2015/006",
 "ley-2015-007": "ley/2015/007",
 "ley-2015-008": "ley/2015/008",
@@ -237,5 +263,45 @@
 "ley-2024-003": "ley/2024/003",
 "ley-2024-004": "ley/2024/004",
 "ley-2024-005": "ley/2024/005"
-}
+},
+"place": [
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-(\\d\\d)-(\\d\\d)-([0-9a-z-]+)",
+"\\1/\\2/\\3-\\4-\\5"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([0-9][0-9a-z-]*)",
+"\\1/\\2/\\3"
+],
+[
+"([a-z][a-z-]*?)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\3/\\2"
+],
+[
+"([a-z0-9-]+)-regulations?-(1[6-9]\\d\\d|20[0-2]\\d)",
+"regulation/\\2/\\1"
+],
+[
+"([a-z0-9-]+)-(act|law|code|ordinance|rules|statute|decree|order)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\2/\\3/\\1"
+],
+[
+"([a-z][a-z0-9-]+)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"act/\\2/\\1"
+],
+[
+"(constitu\\w*|konstitu\\w*|verfassung|grundgesetz|lei-organica|ustava|ustav)(-.*)?",
+"constitution/\\g<0>"
+],
+[
+"(cod|kodeks|kodeksi|kodik|kod|codice|code|kodex)[a-z]*-.+",
+"code/\\g<0>"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([a-z][0-9a-z-]*)",
+"\\1/\\2/\\3"
+]
+],
+"unplaced": "hold",
+"extended": "2026-12-29"
 }
